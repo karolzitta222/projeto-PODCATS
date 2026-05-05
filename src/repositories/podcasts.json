@@ -1,0 +1,100 @@
+[
+  {
+    "podcastName": "flow",
+    "episode": "CBUM - Flow #319",
+    "videoId": "pQSuQmUfS30",
+    "categories": ["saúde", "esporte", "bodybuilder"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "RUBENS BARRICHELLO - Flow #339",
+    "videoId": "4KDGTdiOV4I",
+    "categories": ["esporte", "corrida"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "Felipão - Flow #339",
+    "videoId": "00000",
+    "categories": ["esporte", "programação"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "Xuxa",
+    "videoId": "00000",
+    "categories": ["humor"]
+  }
+
+  {
+    "podcastName": "flow",
+    "episode": "NEYMAR JR - Flow #400",
+    "videoId": "abc123xyz01",
+    "categories": [
+      "esporte",
+      "futebol"
+    ]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "ALAN TURING - Flow #401",
+    "videoId": "abc123xyz02",
+    "categories": [
+      "tecnologia",
+      "programação"
+    ]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "ANITTA - Venus #210",
+    "videoId": "abc123xyz03",
+    "categories": [
+      "música",
+      "entretenimento"
+    ]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "BRUNA MARQUEZINE - Venus #211",
+    "videoId": "abc123xyz04",
+    "categories": [
+      "entretenimento",
+      "celebridades"
+    ]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "ELON MUSK - Flow #402",
+    "videoId": "abc123xyz05",
+    "categories": [
+      "tecnologia",
+      "negócios"
+    ]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "GUSTAVO KUERTEN - Flow #403",
+    "videoId": "abc123xyz06",
+    "categories": [
+      "esporte",
+      "tênis"
+    ]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "TATI BERNARDI - Venus #212",
+    "videoId": "abc123xyz07",
+    "categories": [
+      "humor",
+      "literatura"
+    ]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "GABRIEL MEDINA - Flow #404",
+    "videoId": "abc123xyz08",
+    "categories": [
+      "esporte",
+      "surf"
+    ]
+  }
+]
+
